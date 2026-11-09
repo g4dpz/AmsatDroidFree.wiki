@@ -1,1 +1,50 @@
-Welcome to the AmsatDroidFree wiki!
+# AmsatDroid
+
+Amateur radio satellite pass calculator and companion for Android, by David Johnson, G4DPZ.
+
+AmsatDroid predicts amateur satellite passes for your location, shows a live sky view and ground track, and helps you work a pass with Doppler-corrected frequencies, pass alerts, a compass-oriented sky chart and an aiming aid. It is open source, with no ads, no accounts and no tracking.
+
+## Get the app
+
+- **Google Play:** coming soon. This page will link to the listing once it is live.
+- **From source:** build it yourself from the [GitHub repository](https://github.com/g4dpz/AmsatDroidFree). Requires Android 11 or later.
+
+## Features
+
+- **Pass prediction** for your location, with a selectable time window and start time.
+- **Sky view** of the selected pass, with the live satellite position.
+- **Ground-track map** with the satellite footprint and your home marker, updated every second.
+- **Doppler-corrected frequencies** from the OscarWatch transponder database: choose a transponder mode and see the downlink to tune and the uplink to transmit, including inverting transponders and FM CTCSS tones.
+- **Pass alerts** with a countdown notification and optional spoken announcements.
+- **Compass-oriented sky chart** and **Aim mode**, which tells you which way to turn and tilt your device. It works on devices without a gyroscope.
+- **All satellites overview:** everything above the horizon now, and what is coming next, across the whole catalogue.
+- **Keps updates** from Celestrak or AMSAT, on demand or automatically about every 24 hours.
+- **Home screen widget** showing the next pass for your selected satellite.
+- **Red night mode** to protect your night vision, which can switch automatically in the dark.
+- **Phone and tablet layouts**, including a landscape dashboard.
+
+## Setting your location
+
+Open the menu, choose **Set home location**, then either type an IARU (Maidenhead) locator or latitude and longitude, or press **Use GPS** or **Use network location**. Location permission is optional and is only used when you press one of those buttons.
+
+## Privacy
+
+AmsatDroid does not send your location or anything that identifies you to the developer or anyone else. See the [[Privacy Policy]].
+
+## Data sources and credits
+
+- **Transponder frequencies:** the [OscarWatch](https://github.com/magicbug/OscarWatch-Tracker) transponder database by Peter Goodhall, MM9SQL, synced from tle.oscarwatch.org.
+- **Orbital elements (keps):** [Celestrak](https://celestrak.org/) and [AMSAT](https://www.amsat.org/).
+- **Orbit prediction:** the SGP4/SDP4 library in `uk.me.g4dpz.satellite`, covered by a golden regression test so predictions do not drift.
+
+## Help and feedback
+
+- Report a problem or suggest a feature on the [issue tracker](https://github.com/g4dpz/AmsatDroidFree/issues).
+- Contributions are welcome through pull requests.
+- Contact: dave@g4dpz.me.uk
+
+## Licence and disclaimer
+
+AmsatDroid is licensed under the GNU General Public License v3.0 or later. The source code is on [GitHub](https://github.com/g4dpz/AmsatDroidFree).
+
+This software is provided "as is" with no explicit or implied warranties in respect of any properties, including, but not limited to, correctness and fitness for purpose.
