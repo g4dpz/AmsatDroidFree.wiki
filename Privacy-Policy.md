@@ -32,6 +32,12 @@ Like any web request, these reveal your device's IP address to the server, and t
 - No analytics or crash-reporting services.
 - No sale or sharing of data with third parties.
 
+The app itself includes no analytics or crash-reporting code. If you have chosen to share usage and diagnostic data with Google, Google Play may give the developer anonymous crash and performance statistics for the app.
+
+## Beta testers
+
+If you volunteer as a tester, I ask for the email address of your Google account so Google Play can invite you to the test. I use it only for that, keep it in the Play Console tester list, and delete it when the test ends. I do not share it. Google handles your account and Play data under its own privacy policy.
+
 ## Your choices
 
 You can deny or withdraw location permission in Android Settings and enter your location by hand. You can delete everything the app stores by clearing its data or uninstalling it.
