@@ -1,0 +1,49 @@
+# AmsatDroid Privacy Policy
+
+Effective date: 9 November 2026
+
+AmsatDroid (package `uk.me.g4dpz.amsatdroid`) is a free, open source amateur radio satellite pass predictor for Android, written by David Johnson, G4DPZ. Source code: https://github.com/g4dpz/AmsatDroidFree
+
+The short version: the app has no accounts, no advertising, no analytics and no crash reporting. It does not send your location, or anything that identifies you, to the developer or to anyone else.
+
+## Information the app uses
+
+**Your home location.** The app needs your position to work out when satellites pass overhead. You can type an IARU (Maidenhead) locator or latitude and longitude, or you can ask the app to find your position with the "Use GPS" or "Use network location" buttons. Location permission is optional and is only used when you press one of those buttons, to get a single fix. The result is stored on your device only. Network location is provided by the Android system's location services, which are governed by your device's and Google's terms; the app only receives the resulting coordinates.
+
+**Settings and data on your device.** The app stores your chosen satellite, display and alert settings, downloaded orbital elements ("keps"), the transponder database, and any pass alerts you set, all on your device. Android Auto Backup is switched off for this app, so this data is not copied to your Google account or transferred to a new phone. You will need to set your home location again on a new device.
+
+**Notifications and alarms.** Pass alerts are scheduled and shown on your device. If you turn on spoken alerts, the app uses your device's text-to-speech engine, which is provided and governed by the engine's supplier.
+
+**Sensors.** The compass and Aim mode read your device's motion and magnetic sensors while those screens are open. Sensor readings are not stored or sent anywhere.
+
+## What the app sends over the internet
+
+The app downloads public data. It sends no personal data with these requests.
+
+- **Orbital elements (keps)** from the source you choose in Settings: `amsat.org` or `celestrak.org`. The app fetches them when you ask, and automatically about every 24 hours if you leave automatic updates on.
+- **The transponder database** from `tle.oscarwatch.org`, maintained by the OscarWatch project.
+
+Like any web request, these reveal your device's IP address to the server, and the app identifies itself with a user agent such as `AmsatDroid/2.0.0 (Android 15; amateur radio satellite tracker)`, which shows the app version and Android version. Your location, your settings and any device or advertising identifiers are not included. The operators of those servers have their own privacy policies.
+
+## What the app does not do
+
+- No accounts or sign-in.
+- No advertising and no tracking.
+- No analytics or crash-reporting services.
+- No sale or sharing of data with third parties.
+
+## Your choices
+
+You can deny or withdraw location permission in Android Settings and enter your location by hand. You can delete everything the app stores by clearing its data or uninstalling it.
+
+## Children
+
+The app is a general utility for amateur radio operators and is not directed at children. It collects no personal information from anyone.
+
+## Changes
+
+If this policy changes, the new version will be published on this page with a new effective date.
+
+## Contact
+
+David Johnson, G4DPZ: dave@g4dpz.me.uk
