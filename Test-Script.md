@@ -38,13 +38,15 @@ The menu is the three dots at the top right of the main screen.
 
 3.3. Now both sources are stored. In Settings, under **Orbital elements (keps)**, change **Keps source** back to "Amateur (celestrak.org)", then to "New launches (celestrak.org)" again. The satellite list should change straight away each time, with no download or wait.
 
+3.4. Finally, set **Keps source** back to "Amateur (celestrak.org)". New launches only lists satellites launched in the last 30 days, so the rest of this script needs Amateur.
+
 ## 4. Passes
 
 4.1. Choose a satellite you know, such as ISS or SO-50, set **Calculate passes for the next** to 24 hours, and press **Calculate pass**.
 
 4.2. Compare a few pass times with a tracker you trust (another app or a website). Note any that differ by more than a minute.
 
-4.3. Press **Change start time**, pick tomorrow, and calculate again. Then press **Use current time**.
+4.3. Press **Change start time**, pick tomorrow, and calculate again. Then press **Use current time** and press **Calculate pass** once more, so the list shows passes from now again.
 
 4.4. Rotate the device. The list and your choices should stay.
 
@@ -68,7 +70,7 @@ The menu is the three dots at the top right of the main screen.
 
 ## 7. Other screens
 
-7.1. Menu, **Map view**. You should see the ground track, the footprint and your home position.
+7.1. Menu, **Map view**. You should see the ground track, the footprint and your home position. On a tablet held sideways, the map is already on the main screen, so Map view isn't in the menu; check the map there instead.
 
 7.2. Menu, **All satellites**. "Up now" and the coming passes should fill in after a few seconds.
 
