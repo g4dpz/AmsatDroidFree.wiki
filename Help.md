@@ -1,0 +1,110 @@
+# Help
+
+How to use AmsatDroid, written for version 2.0.7. The menu is the three dots at the top right of the main screen.
+
+## Getting started
+
+The first time you open the app, a short **Setup guide** asks for two things:
+
+1. **Your location.** Passes are worked out for where you are. Type your IARU (Maidenhead) locator, such as IO91wm, or your latitude and longitude, or press **Use GPS** or **Use network location**.
+2. **A first satellite.** Choose the satellite whose passes you want to see. You can change it at any time on the main screen.
+
+Press **Done** to finish, or **Skip** to do it later. You can open the guide again from the menu, **Setup guide**.
+
+Until your location is set, the app shows a message with a **Set up** button instead of passes, because passes for the wrong place would be misleading.
+
+## Your home location
+
+Menu, **Settings**, under **Home location**. Enter one of:
+
+- an IARU locator: the latitude and longitude fill in for you;
+- a latitude (-90 to 90) and longitude (-180 to 180) in degrees, east and north positive: the locator fills in for you;
+- your position from the device, with **Use GPS** (can take a minute, best outdoors) or **Use network location**.
+
+Location permission is optional. It is only used when you press one of those buttons, and your location stays on the device. If you deny it, you can still type a locator.
+
+## Passes
+
+On the main screen:
+
+1. Choose a **Satellite**.
+2. Choose how far ahead to look in **Calculate passes for the next**: the next pass only, or 6, 12 or 24 hours.
+3. Passes start from now. To look ahead, press **Change start time** and pick a date and time; **Use current time** goes back to now.
+4. Press **Calculate pass**.
+
+Each pass card shows the date, start time, duration, the azimuth where the satellite rises (AOS) and sets (LOS), and the maximum elevation. Tap a pass to open its sky view.
+
+## Sky view
+
+The sky chart is a view of the sky from your location: the centre is straight up, the edge is the horizon, and north is at the top. It shows the track of the selected pass from AOS to LOS, and the satellite's live position.
+
+- **Compass** turns the chart to match the way you are facing. If asked, move the device in a figure of eight to calibrate the compass.
+- **Aim** tells you which way to turn and how far to raise or lower the device to point at the satellite, then shows **On target**. In Settings, **Aiming points along** sets whether you point with the top edge or the back of the device. Keep the device away from magnets and metal, including your radio: they disturb the compass. Aim needs a compass; a gyroscope is not required.
+
+Below the chart are the satellite's position (elevation, azimuth, latitude, longitude and range) and its frequencies.
+
+## Frequencies (Doppler)
+
+For satellites in the OscarWatch transponder database, the **Frequencies (Doppler)** card shows, for the chosen **Transponder mode**:
+
+- **Downlink (receive):** the nominal frequency and the **Tune** frequency, corrected for Doppler shift.
+- **Uplink (transmit):** the **Transmit** frequency, corrected the other way.
+- The uplink CTCSS tone for FM satellites that need one.
+
+With an inverting transponder, the passband is reversed: moving your uplink higher moves your signal lower in the downlink. When the satellite is below the horizon, the card shows the values it would need now.
+
+## Map view
+
+Menu, **Map view**, shows the satellite's ground track (yellow), its footprint, the area from which it can be seen (red), your home and the satellite itself, with their positions below the map. On large tablets held sideways, the map is on the main screen instead and Map view is not in the menu.
+
+## All satellites
+
+Menu, **All satellites**, looks across the whole list of satellites: **Up now** shows what is above your horizon, with its azimuth and elevation and the time to LOS, and below it the passes coming up. Choose the time window and the **Minimum elevation**, and press **Calculate again** to refresh.
+
+## Pass alerts
+
+Long-press a pass, on the main screen or in All satellites, to set an alert, and long-press it again to clear it. Allow notifications when asked. If Android asks, allow exact alarms too, or alerts may be a few minutes late.
+
+In Settings, under **Pass alerts**:
+
+- **Alert lead time** sets how many minutes before AOS the alert comes. It counts down to AOS, then, once the satellite is up, to LOS. Tap it to open the sky view.
+- **Speak pass alerts** reads the alert aloud with your device's text-to-speech.
+
+## Keps (orbital elements)
+
+Pass predictions need up-to-date orbital elements (keps). Download them from the menu, under **Update keps**, by choosing a source:
+
+- Amateur (amsat.org) or Amateur (celestrak.org): the amateur radio satellites;
+- Weather, Cubesat or Resources (celestrak.org);
+- New launches (celestrak.org): satellites launched in the last 30 days.
+
+The app keeps a copy for each source you have downloaded, so you can switch between them in Settings, **Keps source**, without waiting. A source can be downloaded again two hours after its last download; the app tells you when if you ask too soon. **Update keps automatically every 24 hours** keeps the chosen source fresh.
+
+## Home screen widget
+
+Add the AmsatDroid widget from your launcher's widget list. It shows the next pass of your selected satellite: AOS time, time to go, maximum elevation and the AOS and LOS azimuths.
+
+## Display
+
+In Settings, under **Display**:
+
+- **Theme:** system default, light, dark or **Red night**, which keeps everything in dim red to protect your night vision.
+- **Switch to red night mode automatically in the dark** uses the light sensor.
+- **Keep the screen on while tracking.**
+- **App language.**
+
+## Background activity
+
+Some devices, including Samsung phones and tablets, restrict apps running in the background. That can delay automatic keps updates and pass alerts. If that happens, press **Open app settings** in Settings, under **Background activity**, and set the app's battery use to **Unrestricted**.
+
+## Problems and questions
+
+- Passes look wrong: check your home location in Settings, and download fresh keps.
+- No satellites in the list: download keps from the menu, under **Update keps**.
+- The satellite you want is missing: it may be in another keps source, such as New launches.
+- Report a problem or suggest a feature on the [issue tracker](https://github.com/g4dpz/AmsatDroidFree/issues), or ask in the [AmsatDroid group](https://groups.google.com/g/amsatdroid). Please include your device, Android version and the app version (menu, **About**), but not your exact home coordinates.
+- Contact: dave@g4dpz.me.uk
+
+See also the [[Home]] page and the [[Privacy Policy]].
+
+73, Dave G4DPZ

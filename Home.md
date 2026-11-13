@@ -39,6 +39,7 @@ AmsatDroid does not send your location or anything that identifies you to the de
 
 ## Help and feedback
 
+- How to use the app: see [[Help]].
 - Testing the app? Follow the [[Test Script]].
 - Report a problem or suggest a feature on the [issue tracker](https://github.com/g4dpz/AmsatDroidFree/issues).
 - Contributions are welcome through pull requests.
