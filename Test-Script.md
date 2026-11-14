@@ -22,7 +22,7 @@ The menu is the three dots at the top right of the main screen.
 
 ## 2. Home location
 
-2.1. Menu, **Set home location**. Type your locator (for example IO91wm). The latitude and longitude should fill in to match.
+2.1. Menu, **Settings**. Type your locator (for example IO91wm). The latitude and longitude should fill in to match.
 
 2.2. Type a latitude and longitude instead. The locator should update.
 

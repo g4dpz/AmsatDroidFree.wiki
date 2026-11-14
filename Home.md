@@ -11,6 +11,7 @@ AmsatDroid predicts amateur satellite passes for your location, shows a live sky
 
 ## Features
 
+- **Setup guide** on first start: your location, then a first satellite.
 - **Pass prediction** for your location, with a selectable time window and start time.
 - **Sky view** of the selected pass, with the live satellite position.
 - **Ground-track map** with the satellite footprint and your home marker, updated every second.
@@ -25,7 +26,7 @@ AmsatDroid predicts amateur satellite passes for your location, shows a live sky
 
 ## Setting your location
 
-Open the menu, choose **Set home location**, then either type an IARU (Maidenhead) locator or latitude and longitude, or press **Use GPS** or **Use network location**. Location permission is optional and is only used when you press one of those buttons.
+On a fresh install, a short **Setup guide** asks for your location, then a first satellite. You can skip it and reopen it from the menu, **Setup guide**. To change the location later, open the menu, choose **Settings**, then either type an IARU (Maidenhead) locator or latitude and longitude, or press **Use GPS** or **Use network location**. Location permission is optional and is only used when you press one of those buttons.
 
 ## Privacy
 
