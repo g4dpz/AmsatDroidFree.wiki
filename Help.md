@@ -19,6 +19,8 @@ Menu, **Settings**, under **Home location**. Enter one of:
 - a latitude (-90 to 90) and longitude (-180 to 180) in degrees, east and north positive: the locator fills in for you;
 - your position from the device, with **Use GPS** (can take a minute, best outdoors) or **Use network location**.
 
+A locator is two letters (A to R), two digits, then two letters (A to X), for example IO91wm; two more digits may follow. As you type, the app points out the first character that cannot be right, for example a zero where the letter O belongs (`I091wm` instead of `IO91wm`), so you can correct it before you leave the field. A locator that is only half typed is not an error.
+
 Location permission is optional. It is only used when you press one of those buttons, and your location stays on the device. If you deny it, you can still type a locator.
 
 ## Passes
