@@ -28,7 +28,7 @@ Like any web request, these reveal your device's IP address to the server, and t
 
 ## Crash reports
 When the app crashes or stops responding, it can send a report to Sentry (sentry.io, hosted in the EU) so the developer can find and fix the fault. The report contains the error and its stack trace, the app version, the Android version, the device model, and the time. The app does not add your location, locator, callsign, name, email address, or any account or advertising identifier to the report. It removes the user, the device's own name and its install identifier before sending, and it sends no screenshots, usage data or session data. The error message itself comes from the app's code, and the app does not put personal details into it. Like any web request, it reveals your device's IP address to Sentry's server.
-Internal and closed test versions send crash reports unless you switch them off. In the production version the switch is off until you turn it on. The switch is in Settings, under Privacy, "Send anonymous crash reports", and it only appears in versions that can send reports. Sentry processes the reports under its own privacy policy.
+Internal and closed test versions send crash reports unless you switch them off. In the production version the switch is off until you turn it on. The switch is in Settings, under Privacy, "Send crash reports", and it only appears in versions that can send reports. Sentry processes the reports under its own privacy policy.
 ## What the app does not do
 
 - No accounts or sign-in.
