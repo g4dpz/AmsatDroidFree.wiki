@@ -19,6 +19,7 @@ AmsatDroid predicts amateur satellite passes for your location, shows a live sky
 - **Pass alerts** with a countdown notification and optional spoken announcements.
 - **Compass-oriented sky chart** and **Aim mode**, which tells you which way to turn and tilt your device. It works on devices without a gyroscope.
 - **All satellites overview:** everything above the horizon now, and what is coming next, across the whole catalogue.
+- **Contact planner:** find when a satellite is above the horizon at both your station and another station, with the best moment and the look angles at both ends.
 - **Keps updates** from Celestrak or AMSAT, on demand or automatically about every 24 hours.
 - **Home screen widget** showing the next pass for your selected satellite.
 - **Red night mode** to protect your night vision, which can switch automatically in the dark.
