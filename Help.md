@@ -1,4 +1,4 @@
-How to use AmsatDroid, written for version 2.0.7. The menu is the three dots at the top right of the main screen.
+How to use AmsatDroid, written for version 2.1.0. The menu is the three dots at the top right of the main screen.
 
 ## Getting started
 
