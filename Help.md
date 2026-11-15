@@ -102,7 +102,7 @@ In Settings, under **Display**:
 - **App language.**
 
 ## Crash reports
-Test versions of AmsatDroid send an anonymous report to the developer if the app crashes: the error, the app version and the device model, never your location or name. In Settings, under **Privacy**, **Send anonymous crash reports** turns it off. The switch only appears in versions that can send reports. See the [Privacy Policy](Privacy-Policy) for details.
+Test versions of AmsatDroid send a report to the developer if the app crashes: the error, the app version and the device model. The app does not add your location or name. In Settings, under **Privacy**, **Send crash reports** turns it off. The switch only appears in versions that can send reports. See the [Privacy Policy](Privacy-Policy) for details.
 
 ## Background activity
 
