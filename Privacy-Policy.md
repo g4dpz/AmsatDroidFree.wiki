@@ -1,10 +1,10 @@
 # AmsatDroid Privacy Policy
 
-Effective date: 9 November 2026
+Effective date: 15 November 2026
 
 AmsatDroid (package `uk.me.g4dpz.amsatdroid`) is a free, open source amateur radio satellite pass predictor for Android, written by David Johnson, G4DPZ. Source code: https://github.com/g4dpz/AmsatDroidFree
 
-The short version: the app has no accounts, no advertising, no analytics and no crash reporting. It does not send your location, or anything that identifies you, to the developer or to anyone else.
+The short version: the app has no accounts, no advertising and no analytics. Test versions can send an anonymous crash report if the app crashes, and you can switch that off in Settings. The app does not send your location, or anything that identifies you, to the developer or to anyone else.
 
 ## Information the app uses
 
@@ -22,17 +22,22 @@ The app downloads public data. It sends no personal data with these requests.
 
 - **Orbital elements (keps)** from the source you choose in Settings: `amsat.org` or `celestrak.org`. The app fetches them when you ask, and automatically about every 24 hours if you leave automatic updates on.
 - **The transponder database** from `tle.oscarwatch.org`, maintained by the OscarWatch project.
+- **Crash reports**, only if you have them switched on (see below), to Sentry.
 
 Like any web request, these reveal your device's IP address to the server, and the app identifies itself with a user agent such as `AmsatDroid/2.0.0 (Android 15; amateur radio satellite tracker)`, which shows the app version and Android version. Your location, your settings and any device or advertising identifiers are not included. The operators of those servers have their own privacy policies.
 
+## Crash reports
+When the app crashes or stops responding, it can send a report to Sentry (sentry.io, hosted in the EU) so the developer can find and fix the fault. The report contains the error and its stack trace, the app version, the Android version, the device model, and the time. It does not contain your location, locator, callsign, name, email address, or any account or advertising identifier. The app removes the user, the device's own name and the app's install identifier before sending, and it sends no screenshots, usage data or session data. Like any web request, it reveals your device's IP address to Sentry's server; the developer has asked Sentry not to store IP addresses.
+Internal and closed test versions send crash reports unless you switch them off. In the production version the switch is off until you turn it on. The switch is in Settings, under Privacy, "Send anonymous crash reports", and it only appears in versions that can send reports. Sentry processes the reports under its own privacy policy.
 ## What the app does not do
 
 - No accounts or sign-in.
 - No advertising and no tracking.
-- No analytics or crash-reporting services.
+- No analytics or usage tracking.
+- No crash reports unless the switch in Settings is on (it is on by default in test versions only).
 - No sale or sharing of data with third parties.
 
-The app itself includes no analytics or crash-reporting code. If you have chosen to share usage and diagnostic data with Google, Google Play may give the developer anonymous crash and performance statistics for the app.
+The app includes no analytics code. If you have chosen to share usage and diagnostic data with Google, Google Play may give the developer anonymous crash and performance statistics for the app.
 
 ## Beta testers
 
