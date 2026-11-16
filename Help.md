@@ -1,4 +1,4 @@
-How to use AmsatDroid, written for version 2.1.0. The menu is the three dots at the top right of the main screen.
+How to use AmsatDroid, written for version 2.2.0. The menu is the three dots at the top right of the main screen.
 
 ## Getting started
 
@@ -55,7 +55,7 @@ With an inverting transponder, the passband is reversed: moving your uplink high
 
 ## Map view
 
-Menu, **Map view**, shows the satellite's ground track (yellow), its footprint, the area from which it can be seen (red), your home and the satellite itself, with their positions below the map. On large tablets held sideways, the map is on the main screen instead and Map view is not in the menu.
+Menu, **Map view**, shows the satellite's ground track (yellow), its footprint, the area from which it can be seen (red), your home and the satellite itself, with their positions below the map. On large tablets held sideways, the map is on the main screen instead and Map view is not in the menu. In Settings, under **Display**, **Centre the map on my location** puts your home longitude in the middle of the map and wraps the picture round, which suits stations far from Europe (Australia, New Zealand, the Pacific). It is off by default and needs your home location to be set.
 
 ## All satellites
 
