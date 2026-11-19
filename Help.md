@@ -101,9 +101,6 @@ In Settings, under **Display**:
 - **Keep the screen on while tracking.**
 - **App language.**
 
-## Crash reports
-Test versions of AmsatDroid send a report to the developer if the app crashes: the error, the app version and the device model. The app does not add your location or name. In Settings, under **Privacy**, **Send crash reports** turns it off. The switch only appears in versions that can send reports. See the [Privacy Policy](Privacy-Policy) for details.
-
 ## Background activity
 
 Some devices, including Samsung phones and tablets, restrict apps running in the background. That can delay automatic keps updates and pass alerts. If that happens, press **Open app settings** in Settings, under **Background activity**, and set the app's battery use to **Unrestricted**.
