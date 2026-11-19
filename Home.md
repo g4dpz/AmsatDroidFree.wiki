@@ -7,7 +7,7 @@ AmsatDroid predicts amateur satellite passes for your location, shows a live sky
 ## Get the app
 
 - **Google Play:** coming soon. This page will link to the listing once it is live.
-- **From source:** build it yourself from the [GitHub repository](https://github.com/g4dpz/AmsatDroidFree). Requires Android 11 or later.
+- **From source:** build it yourself from the [GitHub repository](https://github.com/g4dpz/AmsatDroidFree). Requires Android 10 or later.
 
 ## Features
 
