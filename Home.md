@@ -6,19 +6,20 @@ AmsatDroid predicts amateur satellite passes for your location, shows a live sky
 
 ## Get the app
 
-- **Google Play:** coming soon. This page will link to the listing once it is live.
+- **Google Play:** in closed testing, for Android 10 or later. To become a tester, join the [AmsatDroid group](https://groups.google.com/g/amsatdroid) with the Google account you use in the Play Store, then open [the test link]([TEST_LINK]) in Chrome with the same account and tap **Become a tester**.
 - **From source:** build it yourself from the [GitHub repository](https://github.com/g4dpz/AmsatDroidFree). Requires Android 10 or later.
 
 ## Features
 
 - **Setup guide** on first start: your location, then a first satellite.
-- **Pass prediction** for your location, with a selectable time window and start time.
+- **Choose your satellites:** pick the ones you use; the satellite list, the overview and the contact planner's "My satellites" search then use only those. Until you choose, the list is just the ISS.
+- **Pass prediction** for your location, with a selectable time window, start time and minimum elevation.
 - **Sky view** of the selected pass, with the live satellite position.
 - **Ground-track map** with the satellite footprint and your home marker, updated every second.
 - **Doppler-corrected frequencies** from the OscarWatch transponder database: choose a transponder mode and see the downlink to tune and the uplink to transmit, including inverting transponders and FM CTCSS tones.
 - **Pass alerts** with a countdown notification and optional spoken announcements.
 - **Compass-oriented sky chart** and **Aim mode**, which tells you which way to turn and tilt your device. It works on devices without a gyroscope.
-- **All satellites overview:** everything above the horizon now, and what is coming next, across the whole catalogue.
+- **All satellites overview:** everything above the horizon now, and what is coming next, across your chosen satellites.
 - **Contact planner:** find when a satellite is above the horizon at both your station and another station, with the best moment and the look angles at both ends.
 - **Keps updates** from Celestrak or AMSAT, on demand or automatically about every 24 hours.
 - **Home screen widget** showing the next pass for your selected satellite.
@@ -42,6 +43,7 @@ AmsatDroid does not send your location or anything that identifies you to the de
 ## Help and feedback
 
 - How to use the app: see [[Help]].
+- Questions, ideas and news: the [AmsatDroid group](https://groups.google.com/g/amsatdroid).
 - Testing the app? Follow the [[Test Script]].
 - Report a problem or suggest a feature on the [issue tracker](https://github.com/g4dpz/AmsatDroidFree/issues).
 - Contributions are welcome through pull requests.
