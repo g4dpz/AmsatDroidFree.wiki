@@ -1,6 +1,6 @@
 # AmsatDroid Privacy Policy
 
-Effective date: 19 November 2026
+Effective date: 22 November 2026
 
 AmsatDroid (package `uk.me.g4dpz.amsatdroid`) is a free, open source amateur radio satellite pass predictor for Android, written by David Johnson, G4DPZ. Source code: https://github.com/g4dpz/AmsatDroidFree
 
@@ -10,7 +10,7 @@ The short version: the app has no accounts, no advertising, no analytics and no 
 
 **Your home location.** The app needs your position to work out when satellites pass overhead. You can type an IARU (Maidenhead) locator or latitude and longitude, or you can ask the app to find your position with the "Use GPS" or "Use network location" buttons. Location permission is optional and is only used when you press one of those buttons, to get a single fix. The result is stored on your device only. Network location is provided by the Android system's location services, which are governed by your device's and Google's terms; the app only receives the resulting coordinates.
 
-**Settings and data on your device.** The app stores your chosen satellite, display and alert settings, downloaded orbital elements ("keps"), the transponder database, and any pass alerts you set, all on your device. Android Auto Backup is switched off for this app, so this data is not copied to your Google account or transferred to a new phone. You will need to set your home location again on a new device.
+**Settings and data on your device.** The app stores your chosen satellites, display and alert settings, downloaded orbital elements ("keps"), the transponder database, and any pass alerts you set, all on your device. Android Auto Backup is switched off for this app, so this data is not copied to your Google account or transferred to a new phone. You will need to set your home location again on a new device.
 
 **Notifications and alarms.** Pass alerts are scheduled and shown on your device. If you turn on spoken alerts, the app uses your device's text-to-speech engine, which is provided and governed by the engine's supplier.
 
@@ -36,7 +36,7 @@ The app itself includes no analytics or crash-reporting code. If you have chosen
 
 ## Beta testers
 
-If you volunteer as a tester, I ask for the email address of your Google account so Google Play can invite you to the test. I use it only for that, keep it in the Play Console tester list, and delete it when the test ends. I do not share it. Google handles your account and Play data under its own privacy policy.
+To join the test, you either send me the email address of your Google account, or join the AmsatDroid Google Group (https://groups.google.com/g/amsatdroid) with that account. Either way, Google Play uses the address to let you into the test. Only I can see the group's member list. I use the addresses only for the test, I do not share them, and I delete my copy when the test ends; you can leave the group at any time. The group is run by Google under its own privacy policy, and Google handles your account and Play data under that policy too. Messages posted in the group can be read by anyone on the web, so please do not post your exact location or other personal details there.
 
 ## Your choices
 
