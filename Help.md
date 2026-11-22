@@ -1,4 +1,4 @@
-How to use AmsatDroid, written for version 2.2.0. The menu is the three dots at the top right of the main screen.
+How to use AmsatDroid, written for version 2.3.0. The menu is the three dots at the top right of the main screen.
 
 ## Getting started
 
@@ -23,16 +23,25 @@ A locator is two letters (A to R), two digits, then two letters (A to X), for ex
 
 Location permission is optional. It is only used when you press one of those buttons, and your location stays on the device. If you deny it, you can still type a locator.
 
+## Choosing your satellites
+
+Until you choose, the app offers only the ISS, and the main screen says **Only the ISS is offered. Choose your favourite satellites.** Press **Choose satellites**, or **Not now** to hide the message; you can still choose later.
+
+Open **Choose satellites** from Settings, or from the last entry of the Satellite list (**Choose satellites…**). Tick the satellites you use. Search by name or catalogue number; **Select all** and **Clear all** act on the satellites the search shows. Press **Done** to save, or the back arrow to leave without changes.
+
+Your list is used by the Satellite list on the main screen, by **All satellites** and by the Contact planner's **My satellites** search. The satellite you have selected always stays in the Satellite list. A satellite in your list that the current keps source does not have is shown under **Not in the current elements**, where you can remove it; it stays in your list in case you switch back.
+
 ## Passes
 
 On the main screen:
 
-1. Choose a **Satellite**.
+1. Choose a **Satellite**. Only your chosen satellites are offered (see above).
 2. Choose how far ahead to look in **Calculate passes for the next**: the next pass only, or 6, 12 or 24 hours.
-3. Passes start from now. To look ahead, press **Change start time** and pick a date and time; **Use current time** goes back to now.
-4. Press **Calculate pass**.
+3. Choose a **Minimum elevation** (0, 10, 20 or 30 degrees) to hide low passes. With a minimum set and **Next pass only**, the app looks up to 24 hours ahead for the next pass that reaches it. All satellites uses the same setting.
+4. Passes start from now. To look ahead, press **Change start time** and pick a date and time; **Use current time** goes back to now.
+5. Press **Calculate pass**.
 
-Each pass card shows the date, start time, duration, the azimuth where the satellite rises (AOS) and sets (LOS), and the maximum elevation. Tap a pass to open its sky view.
+Each pass card shows the date, start time, duration, the azimuth where the satellite rises (AOS) and sets (LOS), and the maximum elevation. Tap a pass to open its sky view. On a phone, **Sky view** opens the sky chart and frequencies of the selected satellite even when it has no pass, for example QO-100; on a tablet the sky view is already beside the list.
 
 ## Sky view
 
@@ -59,13 +68,13 @@ Menu, **Map view**, shows the satellite's ground track (yellow), its footprint, 
 
 ## All satellites
 
-Menu, **All satellites**, looks across the whole list of satellites: **Up now** shows what is above your horizon, with its azimuth and elevation and the time to LOS, and below it the passes coming up. Choose the time window and the **Minimum elevation**, and press **Calculate again** to refresh.
+Menu, **All satellites**, looks across your chosen satellites (the line under the controls says how many, with **Change** to edit the list): **Up now** shows what is above your horizon, with its azimuth and elevation and the time to LOS, and below it the passes coming up. Choose the time window and the **Minimum elevation**, and press **Calculate again** to refresh.
 
 ## Contact planner
 Menu, **Contact planner**, finds when two stations can both use a satellite. It is for planning only: it has no alerts and no Doppler figures. Use the sky screen or your tracking software at the time of the contact.
 1. Under **Stations**, choose **Add station** and enter a name and a locator (4, 6 or 8 characters) or latitude and longitude. You can save up to 10 stations. Your own station is your home location.
 2. Choose the other station, and the **Minimum elevation** that both stations must reach (0 to 30 degrees).
-3. Choose the **Time window** (12, 24 or 48 hours) and whether to search the selected satellite or all satellites.
+3. Choose the **Time window** (12, 24 or 48 hours) and whether to search the **Selected satellite** or **My satellites**, your chosen satellites.
 4. The **Mutual windows** list shows each window with its start, end, length and best moment. A window of less than a minute may be missed.
 5. Tap a window to see the total path at the best moment, then each station's azimuth, elevation and range, and a timeline through the window. Tap it again to hide the detail.
 The best moment is when the lower of the two elevations is highest.
