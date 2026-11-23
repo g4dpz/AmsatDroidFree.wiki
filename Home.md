@@ -6,7 +6,7 @@ AmsatDroid predicts amateur satellite passes for your location, shows a live sky
 
 ## Get the app
 
-- **Google Play:** in closed testing, for Android 10 or later. To become a tester, join the [AmsatDroid group](https://groups.google.com/g/amsatdroid) with the Google account you use in the Play Store, then open [the test link](https://play.google.com/apps/testing/uk.me.g4dpz.amsatdroid) in Chrome with the same account and tap **Become a tester**.
+- **Google Play:** [get AmsatDroid on Google Play](https://play.google.com/store/apps/details?id=uk.me.g4dpz.amsatdroid), free, for Android 10 or later. To try new versions before they reach everyone, join the [AmsatDroid group](https://groups.google.com/g/amsatdroid) with the Google account you use in the Play Store, then open [the test link](https://play.google.com/apps/testing/uk.me.g4dpz.amsatdroid) in Chrome with the same account and tap **Become a tester**.
 - **From source:** build it yourself from the [GitHub repository](https://github.com/g4dpz/AmsatDroidFree). Requires Android 10 or later.
 
 ## Features
