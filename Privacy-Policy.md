@@ -1,6 +1,6 @@
 # AmsatDroid Privacy Policy
 
-Effective date: 22 November 2026
+Effective date: 8 December 2026
 
 AmsatDroid (package `uk.me.g4dpz.amsatdroid`) is a free, open source amateur radio satellite pass predictor for Android, written by David Johnson, G4DPZ. Source code: https://github.com/g4dpz/AmsatDroidFree
 
@@ -20,10 +20,14 @@ The short version: the app has no accounts, no advertising, no analytics and no 
 
 The app downloads public data. It sends no personal data with these requests.
 
-- **Orbital elements (keps)** from the source you choose in Settings: `amsat.org` or `celestrak.org`. The app fetches them when you ask, and automatically about every 24 hours if you leave automatic updates on.
+- **Orbital elements (keps)**. From version 2.6.0, by default from two sources that the app combines, using the newest elements for each satellite: OscarWatch (`tle.oscarwatch.org`) and AMSAT (`newark192.amsat.org`). You can switch either off in Settings, or set a different AMSAT address (it must use https). The Update keps menu can also fetch a single list from `amsat.org`, `celestrak.org` or `tle.oscarwatch.org`. The app fetches elements when you ask, and automatically every 6, 12 or 24 hours as you choose in Settings (24 hours unless you change it), or never if you choose to update by hand. It may send the server the date or tag of its stored copy, so an unchanged list is not downloaded again. Versions before 2.6.0 fetch from the one source chosen in Settings, `amsat.org` or `celestrak.org`, about every 24 hours if automatic updates are on.
 - **The transponder database** from `tle.oscarwatch.org`, maintained by the OscarWatch project.
 
 Like any web request, these reveal your device's IP address to the server, and the app identifies itself with a user agent such as `AmsatDroid/2.0.0 (Android 15; amateur radio satellite tracker)`, which shows the app version and Android version. Your location, your settings and any device or advertising identifiers are not included. The operators of those servers have their own privacy policies.
+
+## Reports you choose to share
+
+Settings has an Orbital data diagnostics screen, which compares the elements from each source. You can share a report from it, through Android's share menu, to an app and recipient you choose. Nothing is sent unless you do. The report holds only public orbital element details, counts from each source, which sources are switched on and the app version; it does not include your location, locator, callsign or any device identifier.
 
 ## What the app does not do
 
