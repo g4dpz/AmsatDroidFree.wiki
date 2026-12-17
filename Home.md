@@ -13,7 +13,8 @@ AmsatDroid predicts amateur satellite passes for your location, shows a live sky
 
 - **Setup guide** on first start: your location, then a first satellite.
 - **Choose your satellites:** pick the ones you use; the satellite list, the overview and the contact planner's "My satellites" search then use only those. Until you choose, the list is just the ISS.
-- **Pass prediction** for your location, with a selectable time window, start time and minimum elevation.
+- **Pass prediction** for your location, with a selectable time window, start time and minimum elevation. Each card turns orange with a countdown from your alert lead time before AOS, and green with a countdown to LOS while the satellite is up; finished passes leave the list.
+- **My satellites:** the passes of all your chosen satellites in one list, in time order, each card naming its satellite, with geostationary satellites above your horizon (such as QO-100 from Europe) shown as **Always up**. One satellite at a time stays the default.
 - **Sky view** of the selected pass, with the live satellite position.
 - **Ground-track map** with the satellite footprint and your home marker, updated every second.
 - **Doppler-corrected frequencies** from the OscarWatch transponder database: choose a transponder mode and see the downlink to tune and the uplink to transmit, including inverting transponders and FM CTCSS tones.
@@ -21,8 +22,8 @@ AmsatDroid predicts amateur satellite passes for your location, shows a live sky
 - **Compass-oriented sky chart** and **Aim mode**, which tells you which way to turn and tilt your device. It works on devices without a gyroscope.
 - **All satellites overview:** everything above the horizon now, and what is coming next, across your chosen satellites.
 - **Contact planner:** find when a satellite is above the horizon at both your station and another station, with the best moment and the look angles at both ends.
-- **Keps updates** from Celestrak or AMSAT, on demand or automatically about every 24 hours.
-- **Home screen widget** showing the next pass for your selected satellite.
+- **Orbital elements from two sources,** OscarWatch and AMSAT, combined so each satellite uses the newest elements, updated every 6, 12 or 24 hours or by hand. Elements are flagged as old after 7 days and not used after 30 days (90 for higher orbits). An **Orbital data diagnostics** screen in Settings compares the sources and can share a report.
+- **Home screen widget** showing the next pass for your selected satellite, or across your satellites in **My satellites** mode.
 - **Red night mode** to protect your night vision, which can switch automatically in the dark.
 - **Phone and tablet layouts**, including a landscape dashboard.
 
@@ -37,7 +38,7 @@ AmsatDroid does not send your location or anything that identifies you to the de
 ## Data sources and credits
 
 - **Transponder frequencies:** the [OscarWatch](https://github.com/magicbug/OscarWatch-Tracker) transponder database by Peter Goodhall, MM9SQL, synced from tle.oscarwatch.org.
-- **Orbital elements (keps):** [Celestrak](https://celestrak.org/) and [AMSAT](https://www.amsat.org/).
+- **Orbital elements (keps):** [OscarWatch](https://tle.oscarwatch.org/) and [AMSAT](https://www.amsat.org/); earlier versions also used [Celestrak](https://celestrak.org/).
 - **Orbit prediction:** the SGP4/SDP4 library in `uk.me.g4dpz.satellite`, covered by a golden regression test so predictions do not drift.
 
 ## Help and feedback

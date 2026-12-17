@@ -1,4 +1,4 @@
-How to use AmsatDroid, written for version 2.3.0. The menu is the three dots at the top right of the main screen.
+How to use AmsatDroid, written for version 2.6.0. The menu is the three dots at the top right of the main screen.
 
 ## Getting started
 
@@ -29,19 +29,23 @@ Until you choose, the app offers only the ISS, and the main screen says **Only t
 
 Open **Choose satellites** from Settings, or from the last entry of the Satellite list (**Choose satellites…**). Tick the satellites you use. Search by name or catalogue number; **Select all** and **Clear all** act on the satellites the search shows. Press **Done** to save, or the back arrow to leave without changes.
 
-Your list is used by the Satellite list on the main screen, by **All satellites** and by the Contact planner's **My satellites** search. The satellite you have selected always stays in the Satellite list. A satellite in your list that the current keps source does not have is shown under **Not in the current elements**, where you can remove it; it stays in your list in case you switch back.
+Your list is used by the Satellite list on the main screen, by **My satellites**, by **All satellites** and by the Contact planner's **My satellites** search. The satellite you have selected always stays in the Satellite list. A satellite in your list that is not in the current elements is shown under **Not in the current elements**, where you can remove it; it stays in your list in case its elements return.
 
 ## Passes
 
 On the main screen:
 
-1. Choose a **Satellite**. Only your chosen satellites are offered (see above).
+1. Choose **One satellite** (the default) or **My satellites** at the top of the screen:
+   - In **One satellite** mode, choose a **Satellite** (only your chosen satellites are offered; see above).
+   - In **My satellites** mode, the list combines the passes of all your chosen satellites in time order, each card naming its satellite. Geostationary satellites above your horizon (such as QO-100 from Europe, Africa and the Middle East) appear under **Always up**.
 2. Choose how far ahead to look in **Calculate passes for the next**: the next pass only, or 6, 12 or 24 hours.
 3. Choose a **Minimum elevation** (0, 10, 20 or 30 degrees) to hide low passes. With a minimum set and **Next pass only**, the app looks up to 24 hours ahead for the next pass that reaches it. All satellites uses the same setting.
 4. Passes start from now. To look ahead, press **Change start time** and pick a date and time; **Use current time** goes back to now.
 5. Press **Calculate pass**.
 
-Each pass card shows the date, start time, duration, the azimuth where the satellite rises (AOS) and sets (LOS), and the maximum elevation. Tap a pass to open its sky view. On a phone, **Sky view** opens the sky chart and frequencies of the selected satellite even when it has no pass, for example QO-100; on a tablet the sky view is already beside the list.
+Below **Calculate pass**, a line names the selected satellite, the source of its elements (**OscarWatch** or **AMSAT**) and their epoch (or summarises the result in **My satellites** mode).
+
+Each pass card shows the date, start time, duration, the azimuth where the satellite rises (AOS) and sets (LOS), and the maximum elevation. Cards are grey until your **Alert lead time** before AOS, turn orange with an **AOS in** countdown as the pass approaches, and turn green with an **LOS in** countdown while the satellite is up; finished passes leave the list. (The same pass colours appear in **All satellites** and the **Contact planner**.) Tap a pass to open its sky view. On a phone, **Sky view** opens the sky chart and frequencies of the selected satellite even when it has no pass, for example QO-100; on a tablet the sky view is already beside the list.
 
 ## Sky view
 
@@ -71,13 +75,17 @@ Menu, **Map view**, shows the satellite's ground track (yellow), its footprint, 
 Menu, **All satellites**, looks across your chosen satellites (the line under the controls says how many, with **Change** to edit the list): **Up now** shows what is above your horizon, with its azimuth and elevation and the time to LOS, and below it the passes coming up. Choose the time window and the **Minimum elevation**, and press **Calculate again** to refresh.
 
 ## Contact planner
+
 Menu, **Contact planner**, finds when two stations can both use a satellite. It is for planning only: it has no alerts and no Doppler figures. Use the sky screen or your tracking software at the time of the contact.
+
 1. Under **Stations**, choose **Add station** and enter a name and a locator (4, 6 or 8 characters) or latitude and longitude. You can save up to 10 stations. Your own station is your home location.
 2. Choose the other station, and the **Minimum elevation** that both stations must reach (0 to 30 degrees).
 3. Choose the **Time window** (12, 24 or 48 hours) and whether to search the **Selected satellite** or **My satellites**, your chosen satellites.
 4. The **Mutual windows** list shows each window with its start, end, length and best moment. A window of less than a minute may be missed.
 5. Tap a window to see the total path at the best moment, then each station's azimuth, elevation and range, and a timeline through the window. Tap it again to hide the detail.
+
 The best moment is when the lower of the two elevations is highest.
+
 ## Pass alerts
 
 Long-press a pass, on the main screen or in All satellites, to set an alert, and long-press it again to clear it. Allow notifications when asked. If Android asks, allow exact alarms too, or alerts may be a few minutes late.
@@ -89,17 +97,20 @@ In Settings, under **Pass alerts**:
 
 ## Keps (orbital elements)
 
-Pass predictions need up-to-date orbital elements (keps). Download them from the menu, under **Update keps**, by choosing a source:
+Pass predictions need up-to-date orbital elements (keps). Tap **Update keps** in the menu to download fresh elements immediately.
 
-- Amateur (amsat.org) or Amateur (celestrak.org): the amateur radio satellites;
-- Weather, Cubesat or Resources (celestrak.org);
-- New launches (celestrak.org): satellites launched in the last 30 days.
+In Settings, under **Orbital elements (keps)**:
 
-The app keeps a copy for each source you have downloaded, so you can switch between them in Settings, **Keps source**, without waiting. A source can be downloaded again two hours after its last download; the app tells you when if you ask too soon. **Update keps automatically every 24 hours** keeps the chosen source fresh.
+- **Orbital element sources:** **OscarWatch (tle.oscarwatch.org)** and **AMSAT.org JSON GP** are both ticked by default and combined on the device so each satellite uses the best available elements. You can untick either source, though at least one must remain enabled.
+- **Automatic update interval:** **Every 6 hours**, **Every 12 hours**, **Every 24 hours** (the default), or **Manual updates only**.
+- **Aggregation strategy:** **Newest valid orbital epoch** (the default, picking the freshest elements for each satellite) or **Preferred provider with fallback** (where you can set the **Provider priority order**).
+- **Orbital data diagnostics:** compares the enabled sources, showing valid, rejected and selected counts, last update status, discrepancies, and a **Share report** button (the report holds only public orbital element details and no location or personal data).
+
+Elements are flagged as old after 7 days, and expired elements are not used after 30 days (90 days for higher orbits).
 
 ## Home screen widget
 
-Add the AmsatDroid widget from your launcher's widget list. It shows the next pass of your selected satellite: AOS time, time to go, maximum elevation and the AOS and LOS azimuths.
+Add the AmsatDroid widget from your launcher's widget list. It shows the next pass of your selected satellite — or, when **My satellites** is chosen, the next pass across your chosen satellites — with AOS time, time to go, maximum elevation and the AOS and LOS azimuths.
 
 ## Display
 
@@ -117,8 +128,8 @@ Some devices, including Samsung phones and tablets, restrict apps running in the
 ## Problems and questions
 
 - Passes look wrong: check your home location in Settings, and download fresh keps.
-- No satellites in the list: download keps from the menu, under **Update keps**.
-- The satellite you want is missing: it may be in another keps source, such as New launches.
+- No satellites in the list: tap **Update keps** in the menu.
+- The satellite you want is missing: check that both **OscarWatch** and **AMSAT.org JSON GP** are ticked in Settings under **Orbital elements (keps)**, tap **Update keps**, and check **Orbital data diagnostics** to see whether the satellite is in either feed or has expired elements.
 - Report a problem or suggest a feature on the [issue tracker](https://github.com/g4dpz/AmsatDroidFree/issues), or ask in the [AmsatDroid group](https://groups.google.com/g/amsatdroid). Please include your device, Android version and the app version (menu, **About**), but not your exact home coordinates.
 - Contact: dave@g4dpz.me.uk
 
