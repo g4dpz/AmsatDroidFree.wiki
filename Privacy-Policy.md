@@ -1,6 +1,6 @@
 # AmsatDroid Privacy Policy
 
-Effective date: 8 December 2026
+Effective date: 19 December 2026
 
 AmsatDroid (package `uk.me.g4dpz.amsatdroid`) is a free, open source amateur radio satellite pass predictor for Android, written by David Johnson, G4DPZ. Source code: https://github.com/g4dpz/AmsatDroidFree
 
@@ -8,7 +8,7 @@ The short version: the app has no accounts, no advertising, no analytics and no 
 
 ## Information the app uses
 
-**Your home location.** The app needs your position to work out when satellites pass overhead. You can type an IARU (Maidenhead) locator or latitude and longitude, or you can ask the app to find your position with the "Use GPS" or "Use network location" buttons. Location permission is optional and is only used when you press one of those buttons, to get a single fix. The result is stored on your device only. Network location is provided by the Android system's location services, which are governed by your device's and Google's terms; the app only receives the resulting coordinates.
+**Your home location.** The app needs your position to work out when satellites pass overhead. You can type an IARU (Maidenhead) locator or latitude and longitude, or you can press **Use my location** to have the app ask the device for its approximate position. From version 2.7.0 the app asks only for approximate location, never precise location; the position Android gives it is good to a few kilometres. Location permission is optional and is only used when you press that button, to get a single position; nothing runs in the background. The result is stored on your device only. A location you type, or one saved by an earlier version, is used as entered. The position is provided by the Android system's location services, which are governed by your device's and Google's terms; the app only receives the resulting coordinates. Versions before 2.7.0 had separate "Use GPS" and "Use network location" buttons, and "Use GPS" asked for precise location.
 
 **Settings and data on your device.** The app stores your chosen satellites, display and alert settings, downloaded orbital elements ("keps"), the transponder database, and any pass alerts you set, all on your device. Android Auto Backup is switched off for this app, so this data is not copied to your Google account or transferred to a new phone. You will need to set your home location again on a new device.
 
