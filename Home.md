@@ -29,7 +29,7 @@ AmsatDroid predicts amateur satellite passes for your location, shows a live sky
 
 ## Setting your location
 
-On a fresh install, a short **Setup guide** asks for your location, then a first satellite. You can skip it and reopen it from the menu, **Setup guide**. To change the location later, open the menu, choose **Settings**, then either type an IARU (Maidenhead) locator or latitude and longitude, or press **Use GPS** or **Use network location**. Location permission is optional and is only used when you press one of those buttons.
+On a fresh install, a short **Setup guide** asks for your location, then a first satellite. You can skip it and reopen it from the menu, **Setup guide**. To change the location later, open the menu, choose **Settings**, then either type an IARU (Maidenhead) locator or latitude and longitude, or press **Use my location** for an approximate position. Location permission is optional, approximate only, and is only used when you press that button.
 
 ## Privacy
 

@@ -1,6 +1,6 @@
 # Test script
 
-A guided tour of AmsatDroid for testers, written for version 2.6.0. It takes about 20 minutes, plus one real satellite pass for part 5. You don't have to do it all at once, or in this order.
+A guided tour of AmsatDroid for testers, written for version 2.7.0. It takes about 20 minutes, plus one real satellite pass for part 5. You don't have to do it all at once, or in this order.
 
 For each step, note one of:
 
@@ -16,7 +16,7 @@ The menu is the three dots at the top right of the main screen.
 
 ## 1. First start (new installs only)
 
-1.1. The first time you open the app, a **Setup guide** asks for your location and then a first satellite. Enter your locator (or press **Use GPS** or **Use network location**) and press **Next**. Choose a satellite and press **Done**. Passes for that satellite should appear.
+1.1. The first time you open the app, a **Setup guide** asks for your location and then a first satellite. Enter your locator (or press **Use my location**) and press **Next**. Choose a satellite and press **Done**. Passes for that satellite should appear.
 
 1.2. Was it clear what to do next? Tell me either way.
 
@@ -28,7 +28,7 @@ The menu is the three dots at the top right of the main screen.
 
 2.2. Type a latitude and longitude instead. The locator should update.
 
-2.3. Press **Use GPS**, then **Use network location**. Each should fill in your position (GPS can take a minute outdoors). Allow the permission when asked.
+2.3. Press **Use my location**. It should fill in your approximate position (within a few km) and say it is approximate. Allow the permission when asked: Android should offer approximate location only, never precise. If no position comes back (no network, or location services off), the app says so and you can type your locator.
 
 2.4. Optional: deny the location permission. The app should explain, not crash, and you should still be able to type a locator.
 

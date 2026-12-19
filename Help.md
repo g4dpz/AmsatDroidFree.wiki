@@ -1,10 +1,10 @@
-How to use AmsatDroid, written for version 2.6.0. The menu is the three dots at the top right of the main screen.
+How to use AmsatDroid, written for version 2.7.0. The menu is the three dots at the top right of the main screen.
 
 ## Getting started
 
 The first time you open the app, a short **Setup guide** asks for two things:
 
-1. **Your location.** Passes are worked out for where you are. Type your IARU (Maidenhead) locator, such as IO91wm, or your latitude and longitude, or press **Use GPS** or **Use network location**.
+1. **Your location.** Passes are worked out for where you are. Type your IARU (Maidenhead) locator, such as IO91wm, or your latitude and longitude, or press **Use my location**.
 2. **A first satellite.** Choose the satellite whose passes you want to see. You can change it at any time on the main screen.
 
 Press **Done** to finish, or **Skip** to do it later. You can open the guide again from the menu, **Setup guide**.
@@ -17,7 +17,7 @@ Menu, **Settings**, under **Home location**. Enter one of:
 
 - an IARU locator: the latitude and longitude fill in for you;
 - a latitude (-90 to 90) and longitude (-180 to 180) in degrees, east and north positive: the locator fills in for you;
-- your position from the device, with **Use GPS** (can take a minute, best outdoors) or **Use network location**.
+- an approximate position from the device, with **Use my location** (a few kilometres, found once when you press it; it needs a network connection on Android 10 and 11). The app asks only for approximate location, never precise. If no position comes back, type your locator.
 
 A locator is two letters (A to R), two digits, then two letters (A to X), for example IO91wm; two more digits may follow. As you type, the app points out the first character that cannot be right, for example a zero where the letter O belongs (`I091wm` instead of `IO91wm`), so you can correct it before you leave the field. A locator that is only half typed is not an error.
 
